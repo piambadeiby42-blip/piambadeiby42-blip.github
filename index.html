@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las Derivadas en la Contaduría Pública</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.png">
+</head>
+
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Las Derivadas en la Contaduría Pública</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.png">
+</head>
+
+<body>
+    <header>
+        <div class="banner">
+            <img src="favicon.png" alt="icono contable" width="100">
+            <h1>El papel del Cálculo y las Derivadas en la Contaduría Pública</h1>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#justificacion">Justificación</a></li>
+                <li><a href="#problema">Planteamiento del Problema</a></li>
+                <li><a href="#objetivos">Objetivos</a></li>
+                <li><a href="#marco">Marco Conceptual</a></li>
+                <li><a href="#ejemplos">Ejemplos</a></li>
+                <li><a href="#videos">Videos</a></li>
+                <li><a href="#fuentes">Bibliografía</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="contenido">
+        <main>
+
+            <!-- Introducción -->
+            <section id="inicio">
+                <h2>Introducción</h2>
+                <p>
+                    El cálculo diferencial es una rama fundamental de las matemáticas que estudia los cambios y variaciones en las funciones. 
+                    En la contaduría pública, su aplicación permite analizar cómo pequeñas variaciones en variables económicas 
+                    —como ingresos, costos, precios o tasas de interés— pueden influir significativamente en los resultados financieros.
+                </p>
+                <p>
+                    Este trabajo busca analizar cómo el cálculo, especialmente las derivadas, se convierten en herramientas esenciales 
+                    para el profesional contable moderno, al facilitar la interpretación de datos, la proyección de escenarios 
+                    y la optimización de decisiones empresariales.
+                </p>
+                <img src="imagenes/introduccion.jpg" alt="introducción" class="img-seccion">
+            </section>
+
+            <!-- Justificación -->
+            <section id="justificacion">
+                <h2>Justificación</h2>
+                <p>
+                    El ejercicio contable actual exige mucho más que el registro de operaciones: 
+                    requiere capacidad analítica y dominio de herramientas matemáticas que permitan interpretar el comportamiento financiero de una empresa.
+                </p>
+                <p>
+                    El cálculo diferencial ofrece la posibilidad de analizar cómo se comportan los ingresos y los costos ante variaciones en la producción o en los precios, 
+                    lo cual se traduce en una ventaja competitiva para la toma de decisiones. 
+                    Por ello, integrar las derivadas al campo contable fortalece la precisión y la eficiencia en el manejo de la información económica.
+                </p>
+                <img src="imagenes/justificacion.jpg" alt="Justificación" class="img-seccion">
+            </section>
+
+            <!-- Planteamiento del problema -->
+            <section id="problema">
+                <h2>Planteamiento del Problema</h2>
+                <p>
+                    En contaduría, uno de los principales retos consiste en determinar el punto en el cual una empresa alcanza su máxima utilidad o su mínimo costo.
+                    Sin herramientas matemáticas, esta tarea puede ser imprecisa. 
+                    El cálculo diferencial permite modelar esta relación mediante funciones que describen ingresos, costos y utilidades.
+                </p>
+                <p>
+                    Por ejemplo, si una empresa tiene una función de utilidad <strong>U(x) = I(x) - C(x)</strong>, 
+                    la derivada <strong>U'(x)</strong> permite identificar los puntos donde la ganancia es máxima (U'(x)=0).
+                    Esta metodología convierte el análisis financiero en un proceso cuantificable y objetivo.
+                </p>
+                <img src="imagenes/planteamiento.jpg" alt="planteamiento" class="img-seccion">
+            </section>
+
+            <!-- Objetivos -->
+            <section id="objetivos">
+                <h2>Objetivo General</h2>
+                <p>Analizar la aplicación del cálculo diferencial en la contaduría pública, destacando su utilidad para optimizar ingresos, costos y utilidades.</p>
+
+                <h3>Objetivos Específicos</h3>
+                <ul>
+                    <li>Comprender los fundamentos del cálculo diferencial aplicados al análisis financiero.</li>
+                    <li>Formular funciones matemáticas que representen ingresos, costos y utilidades.</li>
+                    <li>Aplicar derivadas para identificar puntos críticos en funciones financieras.</li>
+                    <li>Interpretar los resultados en un contexto contable real.</li>
+                </ul>
+                <img src="imagenes/objetivos.png" alt="objetivos" class="img-seccion">
+            </section>
+
+            <!-- Marco Conceptual -->
+            <section id="marco">
+                <h2>Marco Conceptual</h2>
+                <ul>
+                    <li><strong>Función:</strong> Relación entre dos variables, como el costo y la cantidad producida.</li>
+                    <li><strong>Derivada:</strong> Mide la tasa de cambio instantánea; en contaduría, muestra cómo varían los ingresos o los costos ante cambios productivos.</li>
+                    <li><strong>Función de costo:</strong> Expresión matemática que refleja los gastos totales de producción.</li>
+                    <li><strong>Función de ingreso:</strong> Producto del precio por la cantidad vendida.</li>
+                    <li><strong>Función de utilidad:</strong> Diferencia entre ingresos y costos: U(x) = I(x) - C(x).</li>
+                    <li><strong>Máximos y mínimos:</strong> Puntos donde una función alcanza su valor más alto o más bajo; se obtienen resolviendo U'(x)=0.</li>
+                </ul>
+            </section>
+
+            <!-- Ejemplos -->
+            <section id="ejemplos">
+                <h2>Ejemplos Prácticos</h2>
+                <div class="card">
+                    <h3>Ejemplo 1: Maximizar la Utilidad</h3>
+                    <p>Si una empresa tiene la función de utilidad <strong>U(x) = -2x² + 12x - 10</strong>, 
+                        su derivada <strong>U'(x) = -4x + 12</strong> se iguala a cero para hallar el punto óptimo:
+                        <strong>x = 3</strong>. 
+                        Así, la empresa obtiene su máxima utilidad produciendo 3 unidades.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Ejemplo 2: Costo Marginal</h3>
+                    <p>Si el costo total es <strong>C(x) = 5x² + 20x + 100</strong>, la derivada 
+                        <strong>C'(x) = 10x + 20</strong> indica cuánto aumenta el costo al producir una unidad adicional. 
+                        Esto ayuda al contador a evaluar la eficiencia de producción.</p>
+                </div>
+            </section>
+
+            <!-- Videos -->
+            <section id="videos">
+  <h2>Videos Relacionados</h2>
+  <p>Estos videos ayudan a entender cómo se aplican las derivadas y el cálculo en contextos económicos, contables y financieros:</p>
+
+  <div class="video-card">
+    <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/CFsKW9mtQf0"
+            title="Applications of the derivative to Economics (Part One)"
+            frameborder="0" allowfullscreen></iframe>
+    <p class="video-caption">Applications of the derivative to Economics (Part One) — explicación de derivadas en economía. :contentReference[oaicite:0]{index=0}</p>
+  </div>
+
+  <div class="video-card">
+    <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/YIkM5KM5jwM"
+            title="Aplicación de la DERIVADA a la ECONOMÍA (Nivel: Medio)"
+            frameborder="0" allowfullscreen></iframe>
+    <p class="video-caption">Aplicación de la DERIVADA a la ECONOMÍA (Nivel: Medio) — derivadas en finanzas y economía. :contentReference[oaicite:1]{index=1}</p>
+  </div>
+
+  <div class="video-card">
+    <iframe width="560" height="315"
+            src="https://www.youtube.com/embed/qsSbbeXHRMo"
+            title="Derivadas (1/3)- Matemáticas para Economía"
+            frameborder="0" allowfullscreen></iframe>
+    <p class="video-caption">Derivadas (1/3) – Matemáticas para Economía — introducción a las derivadas en contexto económico. :contentReference[oaicite:2]{index=2}</p>
+  </div>
+
+</section>
+
+            <!-- Bibliografía -->
+            <section id="fuentes">
+                <h2>Bibliografía</h2>
+                <ul>
+                    <li>Stewart, J. (2016). <em>Cálculo de una variable</em>. Cengage Learning.</li>
+                    <li>Larson, R. & Edwards, B. (2019). <em>Cálculo aplicado</em>. Cengage Learning.</li>
+                    <li>Gitman, L. (2018). <em>Principios de administración financiera</em>. Pearson.</li>
+                    <li>Parkin, M. (2017). <em>Microeconomía</em>. Pearson Educación.</li>
+                </ul>
+            </section>
+        </main>
+
+        <!-- Barra lateral -->
+        <aside class="recursos">
+            <h3>Recursos Relacionados</h3>
+            <ul>
+                <li>📊 <a href="https://www.canva.com/design/DAG39zfDgzk/-QEpaFOyaFCXGNa9OlnpRA/view?utm_content=DAG39zfDgzk&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h66f1bde4c6" target="_blank">Infografía: Aplicaciones del cálculo en la contaduría</a></li>
+                <li>🎥 <a href="" target="_blank">Video de exposición: Cálculo y derivadas en finanzas</a></li>
+                <li>🧠 <a href="mapa.html">Mapa conceptual del proyecto</a></li>
+            </ul>
+        </aside>
+    </div>
+
+    <footer>
+        <h5>MEJORANDO CADA DÍA</h5>
+        <h6>Proyecto Integrado de Cálculo e Informática</h6>
+        <h6>By Deiby Jhojanes Piamba Inchima - 1104</h6>
+        <h6>I.E.D. Tecnológico de Madrid - 2025</h6>
+    </footer>
+</body>
+</html>

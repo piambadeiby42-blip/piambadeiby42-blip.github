@@ -1,0 +1,189 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #e6e6e6;
+    margin: 0;
+}
+
+/* Encabezado */
+header {
+    background-color: rgb(37, 49, 87);
+    color: beige;
+    padding: 1em;
+    text-align: center;
+}
+
+.banner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.banner img {
+    width: 90px;
+}
+
+/* Menú */
+nav ul {
+    list-style: none;
+    background-color: #253157;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 0;
+}
+
+nav li {
+    margin: 8px 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffe47a;
+}
+
+/* Contenido principal */
+.contenido {
+    display: flex;
+    flex: 1;
+    padding: 20px;
+}
+
+main {
+    flex: 1;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin-right: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: rgb(13, 5, 58);
+    border-bottom: 2px solid rgb(13, 5, 58);
+    padding-bottom: 5px;
+}
+
+.card {
+    background-color: #f3f3f3;
+    padding: 15px;
+    border-left: 5px solid rgb(13, 5, 58);
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+/* Barra lateral */
+.recursos {
+    background-color: #1c1a3b; /* tono oscuro elegante */
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px;
+    width: 300px;
+    color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+.recursos h3 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 15px;
+    font-size: 1.3em;
+}
+
+.recursos ul {
+    list-style: none;
+    padding-left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.recursos li {
+    margin: 0;
+}
+
+.recursos a {
+    display: block;
+    background-color: #2e2b5f; /* tono intermedio */
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 10px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 6px rgba(0,0,0,0.2);
+}
+
+/* Efecto hover (resalta el botón suavemente) */
+.recursos a:hover {
+    background-color: #3e3a7b;
+    transform: scale(1.02);
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+footer {
+    background-color: rgb(37, 49, 87);
+    color: white;
+    text-align: center;
+    padding: 1em;
+    margin-top: 20px;
+}
+/* --- SECCIÓN DE VIDEOS --- */
+#videos {
+  margin: 40px 0;
+  padding: 20px;
+}
+
+#videos h2 {
+  color: rgb(13, 5, 58); /* 🔵 mismo azul que los demás títulos */
+  font-family: 'Times New Roman', Times, serif;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+#videos p {
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.video-card {
+  background-color: #1c1a3b;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  text-align: center;
+}
+
+.video-card iframe {
+  width: 100%;
+  max-width: 560px;
+  height: 315px;
+  border-radius: 10px;
+  border: none;
+  display: block;
+  margin: 0 auto 10px auto;
+}
+
+.video-caption {
+  color: #e0e0e0;
+  font-size: 0.95em;
+  line-height: 1.4;
+  text-align: center;
+}
+.img-seccion {
+    width: 100%;
+    max-width: 600px;
+    display: block;
+    margin: 15px auto;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}

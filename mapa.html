@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mapa Conceptual - Cálculo y Contaduría</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background-color: #0e0b2b;
+      color: white;
+      font-family: "Poppins", sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      padding: 30px;
+    }
+
+    h1 {
+      color: #f5c542;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .mapa-container {
+      background-color: #1c1a3b;
+      border-radius: 15px;
+      padding: 25px;
+      width: 90%;
+      max-width: 900px;
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+    }
+
+    .mapa {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nodo {
+      background-color: #2e2b5f;
+      color: white;
+      padding: 15px 25px;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.3);
+      transition: all 0.3s ease;
+    }
+
+    .nodo:hover {
+      background-color: #3e3a7b;
+      transform: scale(1.05);
+    }
+
+    .linea {
+      width: 2px;
+      height: 25px;
+      background-color: #f5c542;
+    }
+
+    .boton-volver {
+      margin-top: 30px;
+      background-color: #f5c542;
+      color: #0e0b2b;
+      text-decoration: none;
+      padding: 12px 25px;
+      border-radius: 10px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    .boton-volver:hover {
+      background-color: #ffe78f;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <h1>Mapa Conceptual: Cálculo y Contaduría</h1>
+
+  <div class="mapa-container">
+    <div class="mapa">
+      <div class="nodo">Cálculo y Contaduría Pública</div>
+      <div class="linea"></div>
+      <div class="nodo">Análisis financiero y toma de decisiones</div>
+      <div class="linea"></div>
+      <div class="nodo">Uso de derivadas para estimar cambios</div>
+      <div class="linea"></div>
+      <div class="nodo">Optimización de costos y ganancias</div>
+      <div class="linea"></div>
+      <div class="nodo">Proyección de tendencias económicas</div>
+      <div class="linea"></div>
+      <div class="nodo">Aplicaciones en informes contables y auditorías</div>
+      <div class="linea"></div>
+      <div class="nodo">Relación entre teoría matemática y práctica profesional</div>
+    </div>
+  </div>
+
+  <a href="index.html" class="boton-volver">⬅ Volver a la página principal</a>
+</body>
+</html>
